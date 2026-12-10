@@ -1,4 +1,4 @@
-# 👋 Hey, I'm Jeel Patel!
+# 👋 Hey, I'm Jeel Parsaniya!
 
 ### 🚀 Aspiring AI/ML Engineer | Python Developer | Problem Solver
 
